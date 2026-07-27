@@ -92,9 +92,7 @@ static/             # 프론트엔드 (HTML / CSS / JS)
 이영찬 (Young Chan Lee)
 
 - Kakao: caramel112  
-- Email: caramel2516@naver.com  
-- LinkedIn: [young-chan-lee-9304a3287](https://www.linkedin.com/in/young-chan-lee-9304a3287/)  
-  (비로그인 시 LinkedIn이 로그인 화면을 띄울 수 있습니다)
+- Email: caramel2516@naver.com
 
 ---
 
