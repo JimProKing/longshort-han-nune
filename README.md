@@ -3,6 +3,10 @@
 BTC, ETH, XRP 무기한 선물 기준으로  
 롱·숏 비율, 지지·저항, 진입/손절/익절 시나리오를 한 화면에서 보는 웹앱입니다.
 
+| 분류 | 상태 | 스택 | 바로 보기 |
+| --- | --- | --- | --- |
+| 핀테크 · 웹앱 | 운영 중 | Python · FastAPI · httpx | [Live](https://web-production-e7d0f.up.railway.app/) |
+
 **데모:** https://web-production-e7d0f.up.railway.app/
 
 Binance / Bybit, Hyperliquid, Kraken 공개 API를 사용합니다.  
@@ -100,3 +104,10 @@ static/             # 프론트엔드 (HTML / CSS / JS)
 
 본 프로젝트는 금융 투자 권유나 자문이 아닙니다.  
 이용으로 인한 손실에 대해 제작자는 책임지지 않습니다.
+
+---
+
+**관련 저장소** · [xrp-dashboard](https://github.com/JimProKing/xrp-dashboard) · [elliott-wave-scanner](https://github.com/JimProKing/elliott-wave-scanner) · [xrpl_examples](https://github.com/JimProKing/xrpl_examples) · [elliott-wave-stock-recommender](https://github.com/JimProKing/elliott-wave-stock-recommender)
+
+<sub>[JimProKing](https://github.com/JimProKing) · 이영찬 — 전체 저장소는 프로필의 프로젝트 지도에서 분야별로 볼 수 있습니다.</sub>
+<!-- jpk-footer -->
