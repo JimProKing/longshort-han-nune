@@ -5,9 +5,9 @@ BTC, ETH, XRP 무기한 선물 기준으로
 
 | 분류 | 상태 | 스택 | 바로 보기 |
 | --- | --- | --- | --- |
-| 핀테크 · 웹앱 | 운영 중 | Python · FastAPI · httpx | [Live](https://web-production-e7d0f.up.railway.app/) |
+| 핀테크 · 웹앱 | 완료 · 온라인 데모 중단 | Python · FastAPI · httpx | 로컬 실행 |
 
-**데모:** https://web-production-e7d0f.up.railway.app/
+> 온라인 데모는 운영을 중단했습니다(Railway 배포 종료). 아래 방법으로 내 PC에서 실행해 보세요.
 
 Binance / Bybit, Hyperliquid, Kraken 공개 API를 사용합니다.  
 API 키는 필요 없습니다.
